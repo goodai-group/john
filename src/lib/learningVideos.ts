@@ -21,6 +21,18 @@ export const LEARNING_VIDEOS: LearningVideo[] = [
     durationMinutes: 2
   },
   {
+    id: 'yt-platform-intro',
+    titleZh: '平台介绍视频：怎么用商业健康体检仪',
+    titleEn: 'Platform Intro Video: How to Use the Business Health Check Tool',
+    descriptionZh: '第一次使用先看这一支：了解平台能帮你做什么，以及从填表到看懂报告的整个流程。',
+    descriptionEn: 'Start here if you are new: what the platform does and how to go from the form to reading your report.',
+    category: '平台入门',
+    categoryEn: 'Getting Started',
+    source: 'youtube',
+    url: 'https://www.youtube.com/watch?v=zfgZcVBoNPU',
+    durationMinutes: 3
+  },
+  {
     id: 'yt-cost-accounting-basics',
     titleZh: '小微生意成本核算入门（含税收、注册与设备折旧）',
     titleEn: 'Cost Accounting Basics for Micro-Businesses (Tax, Registration & Depreciation)',

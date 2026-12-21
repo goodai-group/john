@@ -124,6 +124,17 @@ export const AppGuideModal: React.FC<AppGuideModalProps> = ({
           {/* TAB 1: INTRO */}
           {activeTab === 'intro' && (
             <div className="space-y-4">
+              <div className="rounded-2xl overflow-hidden border border-neutral-200 bg-black aspect-video">
+                <iframe
+                  src="https://www.youtube-nocookie.com/embed/zfgZcVBoNPU?rel=0"
+                  title={language === 'zh' ? '平台介绍视频' : 'Platform intro video'}
+                  className="w-full h-full"
+                  loading="lazy"
+                  allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+                  allowFullScreen
+                  referrerPolicy="strict-origin-when-cross-origin"
+                />
+              </div>
               <div className="p-4 rounded-2xl bg-teal-50/70 border-2 border-teal-100 text-teal-950 space-y-2">
                 <h3 className="text-sm font-bold flex items-center gap-1.5 text-teal-900">
                   <Sparkles className="w-4 h-4 text-teal-600" />
